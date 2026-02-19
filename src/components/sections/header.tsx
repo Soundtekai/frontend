@@ -45,6 +45,13 @@ const Header = () => {
     Products: {
       items: [
         {
+          icon: <Sparkles className="w-5 h-5" />,
+          title: "AudioTensor",
+          description: "GPU-accelerated AI platform for voice",
+          href: "/products/audio-tensor",
+          badge: "Featured"
+        },
+        {
           icon: <Mic className="w-5 h-5" />,
           title: "Speech-to-Text",
           description: "Real-time transcription with 99% accuracy",
@@ -65,7 +72,7 @@ const Header = () => {
           badge: "New"
         },
         {
-          icon: <Sparkles className="w-5 h-5" />,
+          icon: <BrainCircuit className="w-5 h-5" />,
           title: "Intelligence",
           description: "Sentiment analysis & entity extraction",
           href: "/products/intelligence"

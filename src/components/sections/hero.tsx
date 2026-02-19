@@ -151,9 +151,7 @@ const HeroSection: React.FC = () => {
               {/* Primary Button */}
               <a
                 className="group relative h-12 w-full sm:w-auto sm:min-w-[160px] overflow-hidden rounded-md bg-white px-8 text-[15px] font-bold text-black transition-all duration-300 flex items-center justify-center hover:bg-gray-200"
-                href="https://app.soundtekai.com/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/products/audio-tensor"
               >
                 <span className="relative z-10">Get Started</span>
               </a>
